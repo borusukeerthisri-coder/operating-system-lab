@@ -1,0 +1,57 @@
+AIM AND THEORY 
+
+Navigate the Linux directory tree and create, inspect, copy, move and remove files and directories. 
+
+The root directory (/) is the starting point of the Linux directory tree. An absolute path begins with /; a relative path is interpreted from the current working directory. 
+
+whoami 
+pwd 
+bash --version 
+python3 --version 
+
+Sample: student; /home/student; GNU Bash 5.x; Python 3.x. If a utility is missing, consult the instructor. 
+
+1A. File and directory navigation 
+
+mkdir -p ~/os-lab/s1 
+cd ~/os-lab/s1 
+pwd 
+mkdir notes backup 
+cd notes 
+pwd 
+cd .. 
+ls 
+cd / 
+pwd 
+cd ~/os-lab/s1 
+
+1B code: 
+
+1B. Everyday commands 
+
+date 
+cal 
+who 
+whoami 
+echo "Hello OS" 
+clear 
+history 
+wc -l notes/report.txt 
+sort notes/report.txt 
+grep -n Shell notes/report.txt 
+find . -name "*.txt" 
+
+Try each command in the table inside ~/os-lab/s1. Commands that produce no visible output are usually successful if they return exit status 0. 
+
+who lists recorded login sessions; whoami identifies the effective account. grep searches file contents; find searches directory entries. history and clear do not delete ordinary files. 
+
+Redirection and pipes 
+
+cd ~/os-lab/s1 
+date > log.txt 
+echo "Session 1 Completed" >> log.txt 
+cat log.txt 
+wc -l < log.txt 
+grep -n Shell notes/report.txt | wc -l 
+ls missing-file.txt 2> error.txt 
+cat error.txt
